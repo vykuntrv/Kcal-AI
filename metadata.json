@@ -1,0 +1,6 @@
+{
+  "name": "Kcal AI",
+  "description": "Know what you eat. Own how you live. Clinical-grade AI-driven Indian nutrition and lifestyle app with AI camera and smart coach.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
